@@ -7,6 +7,7 @@ Every block had a [block ID](block-list) that is used in the game code, and when
 # Blocks
 ## Natural Blocks
 [Stone](stone-block)
+
 [Dirt](dirt-block)
 ## Construction Blocks
 ## Utility Blocks
