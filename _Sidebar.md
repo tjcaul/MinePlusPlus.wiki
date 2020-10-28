@@ -1,0 +1,5 @@
+* [Home](home)
+* [Gameplay](gameplay)
+  * [Blocks](blocks)
+  * [Items](items)
+  * [World Generation](world-generation)
