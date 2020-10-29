@@ -11,5 +11,5 @@
   * [How to develop](how-to-develop)
   * [Code Systems](code-systems)
   * [Code Standards](code-standards)
-* [Wiki](wiki-info)
+* [Wiki](wiki-information)
   * [Wiki standards](wiki-standards)
