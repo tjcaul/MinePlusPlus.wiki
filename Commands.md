@@ -1,4 +1,3 @@
-# Commands
 Commands are powerful tools which allow you to build and play more efficiently, make the game harder or easier, and much more. Because if their power, they require Cheats to be enabled, so you can know whether a world is legitimate or not.
 
 Commands can currently only be run from the serial console of a connected computer. On-device command entering will be available in the future.
