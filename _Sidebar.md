@@ -3,6 +3,7 @@
   * [Blocks](blocks)
   * [Items](items)
   * [World Generation](world-generation)
+  * [Commands](commands)
 * [Game](game)
   * [Updates](updates)
   * [History](history)
