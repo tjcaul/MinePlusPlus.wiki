@@ -14,4 +14,10 @@
 ## Beginning Development
 > In early August, I actually created the original sketch. I created all the files I expected to need in advance (`block.h/.cpp`, `ids.h`, `world.h/.cpp`, `player.h/.cpp`, `mob.h/.cpp`), and created classes with all the function prototypes. 
 ## Before GitHub
-> In August and September, I worked on adding basic functions and setting up a structure for the code. 
+> In August and September, I worked on adding basic functions and setting up a structure for the code. I set up memory systems for blocks and items, rendering, button support, and world generation and saving. 
+## Going Public
+> While in the midst of fixing a serious bug in world saving and loading, I decided to create a repository on GitHub earlier than planned. I had planned to make the project public after the release of `v0.1.0`, but the benefits of having my code safe on a server as opposed to on my personal (potentially corruptible) hard drive, and being able to document my changes, convinced me to go public. And so, on October 14, 2020, Mine++ became official.
+>
+> Since then, I’ve been working on releasing `v0.1.0`, so the game can *really* be worthy of public attention.
+
+> -- Fluzzlesnuff
