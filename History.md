@@ -12,4 +12,6 @@
 > I was simultaneously doing extensive research online into some of the C++ concepts I didn’t fully understand, like pointers, references, dynamic memory allocation, and the conditional operator (`?:`).
 
 ## Beginning Development
-> In early August, I actually created the original sketch. I created all the files I expected to need in advance (`block.h/.cpp`, `ids.h`...
+> In early August, I actually created the original sketch. I created all the files I expected to need in advance (`block.h/.cpp`, `ids.h`, `world.h/.cpp`, `player.h/.cpp`, `mob.h/.cpp`), and created classes with all the function prototypes. 
+## Before GitHub
+> In August and September, I worked on adding basic functions and setting up a structure for the code. 
