@@ -12,5 +12,4 @@
 > I was simultaneously doing extensive research online into some of the C++ concepts I didn’t fully understand, like pointers, references, dynamic memory allocation, and the conditional operator (`?:`).
 
 ## Beginning Development
-> In early August, I actually created the original sketch. I created all the files... (to be continued)
-
+> In early August, I actually created the original sketch. I created all the files I expected to need in advance (`block.h/.cpp`, `ids.h`...
