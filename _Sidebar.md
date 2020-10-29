@@ -1,6 +1,7 @@
 * [Home](home)
 * [Gameplay](gameplay)
   * [Blocks](blocks)
+    * [Block IDs](block-ids)
   * [Items](items)
   * [World Generation](world-generation)
   * [Commands](commands)
@@ -13,3 +14,4 @@
   * [Code Standards](code-standards)
 * [Wiki](wiki-information)
   * [Wiki standards](wiki-standards)
+    * [Formatting Guide](formatting-guide)
