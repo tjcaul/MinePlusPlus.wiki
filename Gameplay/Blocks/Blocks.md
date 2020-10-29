@@ -2,7 +2,7 @@ In a block-centric game, blocks are the most important part. You can mine them f
 
 Blocks in Mine++ are 2-dimensional, so the world is essentially a grid of blocks. Blocks have different textures to differentiate them. If you can’t guess what blocks the black-and-white textures represent, you can see renders of every single block on each block page.
 
-Every block had a [block ID](block-list) that is used in the game code, and when referring to a block in commands.
+Every block had a [block ID](block-ids) that is used in the game code, and when referring to a block in commands.
 
 # Blocks
 ## Natural Blocks
