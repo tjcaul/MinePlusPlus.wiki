@@ -1,0 +1,5 @@
+0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111
+0000,Air,Fire,Dirt,Cobblestone,Lava 0,Lava 1,Lava 2,Lava 3,Water 0,Water 1,Water 2,Water 3,Water 4,Water 5,Water 6,Water 7
+0001,Farmland 0,Farmland 1,Farmland 2,Farmland 3,Wheat 0,Wheat 1,Wheat 2,Wheat 3,Carrot 0,Carrot 1,Carrot 2,Carrot 3,Potato 0,Potato 1,Potato 2,Potato 3
+0010,Coal Ore,Iron Ore,Gold Ore,Diamond Ore,Door Closed,Door Open,Trap Closed,Trap Open,Stone,Sandstone,Gravel,Sand,Wood,Planks,Leaves,Obsidian
+0011,Glass,Stone Bricks,Wool,Gold Block,Bed,Ladder,Torch,Sponge,Craft Table,Furnace,Chest,Grass,Sapling,Flower,TNT Unlit,TNT Lit

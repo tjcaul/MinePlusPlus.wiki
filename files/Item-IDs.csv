@@ -1,0 +1,9 @@
+0000,0001,0010,0011,0100,0101,0110,0111,1000,1001,1010,1011,1100,1101,1110,1111
+0000,Nothing,Gunpowder,Dirt,Cobblestone,,,,,,,,,,,,
+0001,,,,,Wheat,Seeds,,,Carrot,,,,Potato,,,
+0010,,Iron Ore,Gold Ore,,Door,,Trapdoor,,Stone,Sandstone,Gravel,Sand,Wood,Planks,,Obsidian
+0011,Glass,Stone Bricks,Wool,Gold Block,Bed,Ladder,Torch,Sponge,Craft Table,Furnace,Chest,,Sapling,Flower,TNT,
+0100,Wood Sword,Wood Pick,Wood Shovel,Wood Axe,Wood Hoe,Stone Sword,Stone Pick,Stone Shovel,Stone Axe,Stone Hoe,Gold Sword,Gold Pick,Gold Shovel,Gold Axe,Gold Hoe,Iron Sword
+0101,Iron Pick,Iron Shovel,Iron Axe,Iron Hoe,Dia Sword,Dia Pick,Dia Shovel,Dia Axe,Dia Hoe,Bow,Arrow,Flint,Coal,Gold,Iron,Diamond
+0110,L Helmet,L Chest,L Leg,L Boots,G Helmet,G Chest,G Leg,G Boots,I Helmet,I Chest,I Leg,I Boots,D Helmet,D Chest,D Leg,D Boots
+0111,Stick,Leather,String,Bucket,W Bucket,L Bucket,Chicken,C Chicken,Pork,C Pork,Beef,C Beef,Flint & Steel,Charcoal,Bread,Feather
