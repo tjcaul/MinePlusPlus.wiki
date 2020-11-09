@@ -15,16 +15,16 @@ In the planning and early development stages, a slightly different system was us
 
 **CSV**
 
-[Blocks](Old-Charts/CSV/Block-IDs.csv)
+[Blocks](./Old-Charts/CSV/Block-IDs.csv)
 
-[Control IDs](Old-Charts/CSV/Control-IDs.csv)
+[Control IDs](./Old-Charts/CSV/Control-IDs.csv)
 
-[Items](Old-Charts/CSV/Item-IDs.csv)
+[Items](./Old-Charts/CSV/Item-IDs.csv)
 
 **TSV**
 
-[Blocks](Old-Charts/CSV/Block-IDs.tsv)
+[Blocks](./Old-Charts/CSV/Block-IDs.tsv)
 
-[Control IDs](Old-Charts/CSV/Control-IDs.tsv)
+[Control IDs](./Old-Charts/CSV/Control-IDs.tsv)
 
-[Items](Old-Charts/CSV/Item-IDs.tsv)
+[Items](./Old-Charts/CSV/Item-IDs.tsv)
