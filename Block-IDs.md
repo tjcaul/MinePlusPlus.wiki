@@ -15,16 +15,16 @@ In the planning and early development stages, a slightly different system was us
 
 **CSV**
 
-[Blocks](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Block-IDs.csv)
+[Blocks](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Block-IDs.csv)
 
-[Control IDs](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Control-IDs.csv)
+[Control IDs](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Control-IDs.csv)
 
-[Items](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Item-IDs.csv)
+[Items](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Item-IDs.csv)
 
 **TSV**
 
-[Blocks](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Block-IDs.tsv)
+[Blocks](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Block-IDs.tsv)
 
-[Control IDs](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Control-IDs.tsv)
+[Control IDs](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Control-IDs.tsv)
 
-[Items](/Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Item-IDs.tsv)
+[Items](Gameplay/Blocks/Block-IDs/Old-Charts/CSV/Item-IDs.tsv)
