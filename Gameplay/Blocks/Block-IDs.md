@@ -15,16 +15,16 @@ In the planning and early development stages, a slightly different system was us
 
 **CSV**
 
-[Blocks](/files/Block-IDs.csv)
+[Blocks](files/Block-IDs.csv)
 
-[Control IDs](/files/Control-IDs.csv)
+[Control IDs](files/Control-IDs.csv)
 
-[Items](/files/Item-IDs.csv)
+[Items](files/Item-IDs.csv)
 
 **TSV**
 
-[Blocks](/files/Block-IDs.tsv)
+[Blocks](files/Block-IDs.tsv)
 
-[Control IDs](/files/Control-IDs.tsv)
+[Control IDs](files/Control-IDs.tsv)
 
-[Items](/files/Item-IDs.tsv)
+[Items](files/Item-IDs.tsv)
