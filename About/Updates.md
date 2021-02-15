@@ -1,4 +1,4 @@
-[<- Last Update](page-doesnt-exist) | [Next Update ->](v0.1.0)
+[<- Last Update](page-doesn't-exist) | [Next Update ->](v0.1.0)
 
 Updates are released to add new functionality or features to the game, or to fix bugs. They come in different types, and are released at different frequencies.
 # Update Types
