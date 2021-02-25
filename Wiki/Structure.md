@@ -17,13 +17,17 @@ For Players
 |   `---Item IDs.md
 |
 |---Mobs
-|---Commands
+`---Commands
+
+Beta Testing
+|---How to Beta Test.md
+`---Known Bugs.md
 
 About
 |---Updates
 |   `---Updates.md
 |
-|---History.md
+`---History.md
 
 
 Wiki
