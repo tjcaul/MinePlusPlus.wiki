@@ -11,17 +11,21 @@
 
 ## Beginning Development
 > In early August, I actually created the original sketch. I created all the files I expected to need in advance (`block.h/.cpp`, `ids.h`, `world.h/.cpp`, `player.h/.cpp`, `mob.h/.cpp`), and created classes with all the function prototypes. 
+
 ## Before GitHub
 > In August and September, I worked on adding basic functions and setting up a structure for the code. I set up memory systems for blocks and items, rendering, button support, and world generation and saving. 
+
 ## Going Public
 > While in the midst of fixing a serious bug in world saving and loading, I decided to create a repository on GitHub earlier than planned. I had planned to make the project public after the release of `v0.1.0`, but the benefits of having my code safe on a server as opposed to on my personal (potentially corruptible) hard drive, and being able to document my changes, convinced me to go public. And so, on October 14, 2020, Mine++ joined the countless other projects hosted on GitHub.
-##Anniversary
+
+## Anniversary
 > In December and January, I paused development and turned my attention to conceptualizing some new ideas. I scribbled diagrams of the storage system and how the player’s sight line would be calculated on scraps of paper. I also read up on even more advanced C++ concepts. But I didn’t commit even once in those two months.
 >
 > In February / March, the anniversary of the idea, I went back to writing code. I optimized and refactored things on both my home computer and my phone, hence all the small commits in that month. I completely redesigned the communication system to closely match the C++ standard library’s `iostream` class, and saved hundreds of bytes of precious memory.
 >
 > I also created the whole suite of update functions to make worlds dynamic.
-##Storage Refactoring
+
+## Storage Refactoring
 > After an unproductive April, I began work on the storage update in early May. I had been dreading starting such a large task.
 >
 > Throughout May and June, I continued to work, but rarely committed to GitHub. I had to ask the Arduino forum for help *twice*.
