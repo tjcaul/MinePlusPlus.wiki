@@ -13,10 +13,6 @@ If you go around and assimilate all the code, your pull request *will* be closed
 # Standards
 ## Binary and Hexadecimal
 
-Use lowercase digits in hexadecimal.
-
-> `0x5c`, not `0x5C`
-
 Use hexadecimal for numbers that shouldn't be decimal, but use binary for things like bitmaps.
 
 > Good: `#define B_NETHERITE 0x9a`
@@ -71,23 +67,19 @@ Use lowercaseBeginnings for functions, instances, and variables (or constants). 
 
 ## Functions
 
-Add spaces after commas.
-> Good: `doSomething(6, 7);`
+Make all pointer or reference parameters `const` (unless, of course, you need them *not* to be).
+
+## `#define` and `const`
+
+Defined or constant numbers should always be used where applicable.
+
+> Good: `block.set(9, 9, dirtID);`
 >
-> Bad: `doSomething(6,7);`
-
-Make all parameters `const` (unless, of course, you need them *not* to be).
-
-## `#define`
-
-Defined numbers should always be used, if applicable.
-> Good: `block.set(9, 9, B_DIRT);`
->
-> Bad: `block.set(9, 9, 0x02);`
+> Bad: `block.set(9, 9, 3);`
 >
 > Good: `for (int i = 0; i < 3; i++)`
 >
-> Bad: `for (int i = 0; i < B_COBBLE; i++) //What does "i is less than cobblestone" mean?`
+> Bad: `for (int i = 0; i < dirtID; i++) //What does "i is less than dirt" mean?`
 >
 
 # Un-Standards
@@ -101,7 +93,8 @@ Where you put the braces doesn't matter.
 > {
 > ```
 
-Tabs or spaces doesn't matter. If you use spaces, please use 2.
+Tabs or spaces doesn't matter. If you use spaces, please use 2. If you use tabs, you should probably set your tab width to 2.
+
 > Good:
 > ```
 > doSomething() {
@@ -167,7 +160,5 @@ Alignment:
 #define B_SAND   0x2b
 #define B_WOOD   0x2c
 ```
-
-Typed tabs, converted to spaces by the Arduino IDE.
 
 `*` for pointer beside the type (`int* pointer;`)
