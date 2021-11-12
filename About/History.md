@@ -33,4 +33,4 @@
 
 > Since then, I’ve been working on releasing `v0.1.0`, so the game can *really* be worthy of someone else’s attention.
 
-> -- Fluzzlesnuff
+> -- tjcaul
