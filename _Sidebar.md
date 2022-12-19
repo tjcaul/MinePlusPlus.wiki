@@ -8,6 +8,3 @@
 * [Game](game)
   * [Updates](updates)
   * [History](history)
-* [Wiki](wiki-information)
-  * [Wiki standards](wiki-standards)
-    * [Formatting Guide](formatting-guide)
